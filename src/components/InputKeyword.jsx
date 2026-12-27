@@ -9,9 +9,8 @@ export default function InputKeyword(){
   const [isShowAlert, setIsShowAlert] = useState(false)
   const navigate = useNavigate()
   function submit(){
-    if(inputKeyword != ''){
-      navigate('/result', {state: inputKeyword})
-      window.location.reload()
+    if(inputKeyword.trim() != ''){
+      navigate('/result', {state: inputKeyword.trim()})
     }else{
       setIsShowAlert(true)
       setTimeout(() => {
